@@ -1,10 +1,12 @@
-# Welcome to 4Pi Technologies
+<p align="center"><img src="/assets/icon-4pi.png" alt="4Pi Technologies" width="160"></p>
 
-4Pi Technologies is the legal home of Arcsecond.io and related softwares.
+# Technology for the night sky.
 
-[Page Infogreffe](https://www.infogreffe.fr/entreprise/4pi-technologies/994657328/17996fd8-b2db-4bd6-b5cd-6e639a34710d) (in French).
+*One consistent suite, from the backyard to the mountaintop.*
 
-## Information
+4Pi Technologies is the legal home of [Arcsecond](https://www.arcsecond.io), [Focale](https://focale.space) and the free tools around them.
+
+<contact@4pi.tech>
 
 ```
 4Pi Technologies
@@ -16,3 +18,4 @@ TVA (VAT): FR87994657328
 Code NAF: 5829C (Edition de logiciels applicatifs)
 email: cedric@4pi.tech
 ```
+
