@@ -16,6 +16,6 @@ SIREN: 994 657 328
 SIRET: 994 657 328 00021
 TVA (VAT): FR87994657328
 Code NAF: 5829C (Edition de logiciels applicatifs)
-email: cedric@4pi.tech
+email: contact@4pi.tech
 ```
 
